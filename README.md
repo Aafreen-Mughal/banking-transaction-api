@@ -1,8 +1,3 @@
-Absolutely. Since this is your **Spring Boot Banking Transaction API** and you're still adding features, I'd keep the README professional but not claim features you haven't implemented yet.
-
-You can paste this directly into `README.md`:
-
-````markdown
 # Banking Transaction API
 
 A backend banking application built with **Java and Spring Boot** that provides RESTful APIs for managing customer bank accounts. The project demonstrates a layered backend architecture using Spring Boot, Spring Data JPA, MySQL, DTOs, and Bean Validation.
@@ -374,15 +369,3 @@ Computer Science | Java | SQL | Spring Boot
 
 ---
 
-## 📄 License
-
-This project is intended for educational and portfolio purposes.
-
-```
-
-### One important recommendation
-
-Since you're **still developing this project**, don't write things like "`@Transactional` implemented" or "`Transaction History implemented`" until you've actually built them.
-
-As we add each feature, we can update the README. By the end, this will read as a **proper banking backend project** rather than a basic CRUD demo.
-```
