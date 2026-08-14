@@ -320,44 +320,7 @@ Invoke-RestMethod `
 ```
 
 ---
-
-## 🎯 Learning Objectives
-
-This project is being developed to strengthen practical understanding of:
-
-* Object-Oriented Programming
-* Java backend development
-* Spring Boot
-* REST API development
-* MVC architecture
-* DTO design
-* Dependency Injection
-* Spring Data JPA
-* Hibernate ORM
-* MySQL
-* Bean Validation
-* Exception Handling
-* Database Transactions
-* Unit Testing
-* API Documentation
-* Git and GitHub
-
----
-
-## 🔮 Future Improvements
-
-The project will be extended into a more complete banking transaction system by implementing:
-
-1. Account update and deletion
-2. Deposit and withdrawal operations
-3. Fund transfers
-4. Transaction history
-5. Atomic database transactions
-6. Global exception handling
-7. Proper monetary handling using `BigDecimal`
-8. API documentation using Swagger/OpenAPI
-9. Unit and integration testing
-10. Improved security and authentication
+-
 
 ---
 
